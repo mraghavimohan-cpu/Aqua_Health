@@ -1,0 +1,65 @@
+# ============================================================
+# SECURITY — Never commit secrets or generated Firebase configs
+# ============================================================
+# Environment variable files
+.env
+**/.env
+*.env
+.env.*
+
+# Firebase & Google service config files (contain API keys)
+lib/firebase_options.dart
+google-services.json
+**/google-services*.json
+ios/Runner/GoogleService-Info.plist
+**/GoogleService-Info.plist
+
+# ============================================================
+# Flutter / Dart / Pub
+# ============================================================
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# ============================================================
+# Platform build artifacts
+# ============================================================
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Symbolication & obfuscation
+app.*.symbols
+app.*.map.json
+
+# ============================================================
+# IDE & Editor
+# ============================================================
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+android/app/google-services.json
+android/app/google-services*.json
+
+# VS Code (optional — keep if you want to share launch configs)
+# .vscode/
